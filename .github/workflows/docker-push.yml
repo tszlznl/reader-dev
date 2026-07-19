@@ -43,7 +43,8 @@ jobs:
         run: |
           mv ./web/dist ./src/main/resources/web
           rm -f src/main/java/com/htmake/reader/ReaderUIApplication.kt
-          gradle -b cli.gradle assemble --info
+          chmod +x ./gradlew
+          ./gradlew -b cli.gradle assemble --info
           mv ./build/libs/*.jar ./reader.jar
 
       - name: Set up Docker Buildx
@@ -96,7 +97,8 @@ jobs:
         run: |
           mv ./web/dist ./src/main/resources/web
           rm -f src/main/java/com/htmake/reader/ReaderUIApplication.kt
-          gradle -b cli.gradle assemble --info
+          chmod +x ./gradlew
+          ./gradlew -b cli.gradle assemble --info
           mv ./build/libs/*.jar ./reader.jar
 
       - name: Set up Docker Buildx
@@ -149,7 +151,8 @@ jobs:
         run: |
           mv ./web/dist ./src/main/resources/web
           rm -f src/main/java/com/htmake/reader/ReaderUIApplication.kt
-          gradle -b cli.gradle assemble --info
+          chmod +x ./gradlew
+          ./gradlew -b cli.gradle assemble --info
           mv ./build/libs/*.jar ./reader.jar
 
       - name: Set up Docker Buildx
